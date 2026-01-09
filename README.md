@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on **e-commerce project**
 
-- 🌱 I’m currently learning **Java core**
+- 🌱 I’m currently learning **DeepLearning,GenAI**
 
 - 💬 Ask me about **nodejs, javascript, react.**
 
