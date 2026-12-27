@@ -8,6 +8,8 @@ What I enjoy most is finding out how things fail: I kill my own servers mid-paym
 | Project | The question | What I found |
 |---|---|---|
 | [**workflow-engine**](https://github.com/madhuthoram/workflow-engine)<br>Python, PostgreSQL | Can an order survive a server crash without charging the customer twice? | With servers being killed during 2,000 orders, a simple retry made 58 extra charges. This engine made **0**. |
+| [**nasdaq-order-book**](https://github.com/madhuthoram/nasdaq-order-book)<br>C++20 | Can every stock's order book be rebuilt from a full Nasdaq day without one mistake, and fast? | 268.7 million messages at **78 ns** each, 3 times as fast as standard C++ containers. A second book agreed after every order message. |
+| [**text-to-sql-agent**](https://github.com/madhuthoram/text-to-sql-agent)<br>Python, local 7B model | Can an AI that queries databases say "I'm not sure" instead of guessing? | Wrong answers fall from 40% to **20.5%**. The price: it answers only about half of the questions. |
 | [**old-logs-vs-ab-test**](https://github.com/madhuthoram/old-logs-vs-ab-test)<br>Python, causal inference | Can old recommendation logs replace an A/B test? | **Not on this data.** The standard best method approved 7 new ideas, and 6 of them were really worse. |
 | [**fraud-scoring-engine**](https://github.com/madhuthoram/fraud-scoring-engine)<br>FastAPI, Redis, LightGBM | Can card fraud be scored in milliseconds, with a reason for each decision? | Catches **45%** of fraud at 1% false alarms on later, unseen data. In three load tests at 1,000 requests a second, 99% of replies came within 20 ms. |
 | [**speech-noise-suppression**](https://github.com/madhuthoram/speech-noise-suppression)<br>PyTorch, ONNX, C | Can a neural noise filter be small enough for a phone? | A **0.86 MB** model raises speech quality (PESQ) from 1.97 to 2.67, against 2.31 for a classic filter. |
@@ -19,7 +21,6 @@ Each project has a README with the tests, the numbers and what did *not* work.
 
 - 🔬 **M.Tech thesis:** an AI agent for cardiac MRI, and how to measure when its answers can be trusted
 - 🔐 **Before this:** AI Security Intern at Qualcomm (May to July 2026)
-- 🛠️ **Building:** a text-to-SQL agent that says "I'm not sure" instead of guessing, and an order book in C++ that replays a full Nasdaq trading day
 
 ## Tools I use
 
